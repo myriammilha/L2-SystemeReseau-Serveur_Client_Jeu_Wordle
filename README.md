@@ -13,7 +13,7 @@ réalisée dans le cadre du module *Système Réseau*.
 │   ├── README.md
 │   ├── RAPPORT.md
 │   └── sujet.pdf
-├── jeu_code/
+├── code_jeu/
 │   ├── serveur.c
 │   ├── client.c
 │   ├── Makefile
