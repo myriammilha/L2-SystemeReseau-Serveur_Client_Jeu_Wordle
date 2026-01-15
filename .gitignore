@@ -1,0 +1,20 @@
+# Exécutables
+serveur
+client
+
+# Fichiers objets
+*.o
+
+# Logs générés
+log.txt
+*.log
+
+# Fichiers temporaires
+*~
+*.swp
+*.swo
+
+# OS / éditeurs
+.DS_Store
+.vscode/
+.idea/
