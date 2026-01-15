@@ -9,16 +9,22 @@ réalisée dans le cadre du module *Système Réseau*.
 ## Organisation du dépôt
 
 ```
-├── docs/
-│   ├── README.md
-│   ├── RAPPORT.md
-│   └── sujet.pdf
-├── code_jeu/
-│   ├── serveur.c
-│   ├── client.c
-│   ├── Makefile
-│   └── log.txt
-└── squelette_WORDLE_2.../
+├── docs
+│   ├── feedback_avant_correction.png
+│   ├── Rapport_SR.odt
+│   ├── Rapport_Wordle.pdf
+│   └── Sujet_projet_wordle_.pdf
+├── log.txt
+├── Makefile
+├── README.md
+├── squelette_WORDLE_20220429
+│   ├── Makefile
+│   ├── mots_5_lettres.c
+│   ├── mots_5_lettres.h
+│   └── wordle_simple.c
+└── src
+    ├── client.c
+    └── serveur.c
 
 ```
 
